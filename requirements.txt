@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+jinja2
+python-multipart
+python-docx
+pypdf
+pytest
+httpx
